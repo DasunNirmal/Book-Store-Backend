@@ -3,3 +3,8 @@ dist
 .env
 generated
 .idea
+.claude
+.agents
+.windsurf
+
+/generated/prisma
